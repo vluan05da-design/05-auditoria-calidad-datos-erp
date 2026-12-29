@@ -1,0 +1,82 @@
+{
+  "resumen_calidad": {
+    "total_filas": 31,
+    "filas_limpias": 25,
+    "filas_con_hallazgos": 6,
+    "duplicados": 1,
+    "nulos_obligatorios": 1,
+    "nit_invalido": 1,
+    "fechas_inconsistentes": 1,
+    "descuadre_matematica": 2,
+    "montos_invalidos": 1
+  },
+  "hallazgos": [
+    {
+      "fila_excel": 6,
+      "factura_id": "FEL-ERP-0005",
+      "nit": "NIT-INVALIDO",
+      "cliente": "Distribuidora Tikal S.A.",
+      "total_gtq": 3841.54,
+      "severidad": "MEDIA",
+      "reglas_fallidas": [
+        "NIT_FORMATO_INVALIDO"
+      ]
+    },
+    {
+      "fila_excel": 9,
+      "factura_id": "FEL-ERP-0008",
+      "nit": "5078419-8",
+      "cliente": "(VACÍO)",
+      "total_gtq": 7220.07,
+      "severidad": "MEDIA",
+      "reglas_fallidas": [
+        "NULO_OBLIGATORIO"
+      ]
+    },
+    {
+      "fila_excel": 12,
+      "factura_id": "FEL-ERP-0011",
+      "nit": "4012763-2",
+      "cliente": "Logística Pacaya S.A.",
+      "total_gtq": 8750.94,
+      "severidad": "MEDIA",
+      "reglas_fallidas": [
+        "FECHA_INCONSISTENTE"
+      ]
+    },
+    {
+      "fila_excel": 16,
+      "factura_id": "FEL-ERP-0015",
+      "nit": "1045210-1",
+      "cliente": "Distribuidora Tikal S.A.",
+      "total_gtq": 13940.43,
+      "severidad": "ALTA",
+      "reglas_fallidas": [
+        "DESCUADRE_IVA_TOTAL"
+      ]
+    },
+    {
+      "fila_excel": 21,
+      "factura_id": "FEL-ERP-0020",
+      "nit": "1045210-1",
+      "cliente": "Distribuidora Tikal S.A.",
+      "total_gtq": -1680.0,
+      "severidad": "ALTA",
+      "reglas_fallidas": [
+        "MONTO_NO_POSITIVO",
+        "DESCUADRE_IVA_TOTAL"
+      ]
+    },
+    {
+      "fila_excel": 32,
+      "factura_id": "FEL-ERP-0003",
+      "nit": "1045210-1",
+      "cliente": "Distribuidora Tikal S.A.",
+      "total_gtq": 21087.24,
+      "severidad": "ALTA",
+      "reglas_fallidas": [
+        "DUPLICADO_FACTURA_ID"
+      ]
+    }
+  ]
+}
